@@ -2,6 +2,6 @@
 
 Organization profile and shared GitHub community files for **Orbis Elite**.
 
-The public Overview content is defined in [`profile/README.md`](profile/README.md).
+The public Overview is defined in [`profile/README.md`](profile/README.md).
 
-© Orbis Elite, Inc.
+© Orbis Elite, Inc. · Steward: Yudhi Isman and Orbis Elite
