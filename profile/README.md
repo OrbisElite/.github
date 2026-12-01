@@ -1,7 +1,6 @@
 <!--
   Orbis Elite — Organization Overview
-  Steward: Yudhi Isman and Orbis Elite
-  © Orbis Elite, Inc. / PT Orbis Elite Industries
+  © Orbis Elite, Inc.
 -->
 
 <p align="center">
@@ -9,7 +8,7 @@
 </p>
 
 <p align="center">
-  <strong>Independent technology group · Integrated digital ecosystem · Founder-led engineering</strong>
+  <strong>Independent technology group · Integrated digital ecosystem · Worldwide</strong>
 </p>
 
 <p align="center">
@@ -24,27 +23,25 @@
   <a href="https://x.com/orbiselite"><img src="https://img.shields.io/badge/X-@orbiselite-1a1a1a?style=for-the-badge&labelColor=0d0d0d&color=C9A86C" alt="X"></a>
   &nbsp;
   <a href="https://www.linkedin.com/company/orbiselite"><img src="https://img.shields.io/badge/LinkedIn-Orbis%20Elite-1a1a1a?style=for-the-badge&labelColor=0d0d0d&color=C9A86C" alt="LinkedIn"></a>
-  &nbsp;
-  <a href="mailto:contact@orbiselite.com"><img src="https://img.shields.io/badge/Contact-contact@orbiselite.com-1a1a1a?style=for-the-badge&labelColor=0d0d0d&color=C9A86C" alt="Contact"></a>
 </p>
 
 ---
 
 ## Overview
 
-**Orbis Elite, Inc.** is a founder-led multinational technology company headquartered in **Jakarta, Indonesia**. The group designs, builds, and operates an integrated digital ecosystem spanning social platforms, private communication, software engineering, artificial intelligence, cloud infrastructure, media, entertainment, digital finance, commerce, mapping, property, and adjacent consumer services.
+**Orbis Elite, Inc.** is a founder-led multinational technology company building an integrated digital ecosystem for the world. The group designs, builds, and operates platforms and systems across social experiences, private communication, software engineering, artificial intelligence, cloud infrastructure, media, entertainment, digital finance, mapping, and related services.
 
-The company began in **2018** as **Orbisflix, Inc.**, a video-on-demand and digital entertainment venture. On **8 April 2022**, it was restructured and renamed **Orbis Elite, Inc.** — expanding from a single entertainment product into a diversified technology and business group. In Indonesia, the operating entity is **PT Orbis Elite Industries**.
+The company began in **2018** as **Orbisflix, Inc.**, a video-on-demand and digital entertainment venture. On **8 April 2022**, it was restructured and renamed **Orbis Elite, Inc.** — expanding from a single entertainment product into a diversified technology group with a worldwide mandate.
 
-Orbis Elite’s long-term thesis is simple and demanding: people should not live across fragmented digital islands. Identity, communication, creation, payment, media, and infrastructure should interoperate inside one coherent ecosystem — with clarity of architecture, discipline of engineering, and permanence of stewardship.
+Orbis Elite’s long-term thesis is deliberate: people should not live across fragmented digital islands. Identity, communication, creation, payment, media, and infrastructure should interoperate inside one coherent ecosystem — with clarity of architecture, discipline of engineering, and permanence of stewardship.
 
 | | |
 | :--- | :--- |
-| **Legal / brand** | Orbis Elite, Inc. · PT Orbis Elite Industries |
+| **Company** | Orbis Elite, Inc. |
 | **Founded** | 2018 (Orbisflix) · 2022 (Orbis Elite) |
 | **Founder** | Yudhi Isman — Founder, Chairman & CEO |
-| **Headquarters** | Bellezza BSA, Permata Hijau, South Jakarta, Indonesia |
-| **Focus** | Platforms · Languages · Infrastructure · Media · Commerce |
+| **Scope** | Worldwide |
+| **Focus** | Platforms · Languages · Infrastructure · Media · Services |
 | **Public engineering** | [Kelorin](https://github.com/OrbisElite/Kelorin) · [kelorin-textmate](https://github.com/OrbisElite/kelorin-textmate) |
 | **Web** | [orbiselite.com](https://orbiselite.com) |
 
@@ -52,7 +49,7 @@ Orbis Elite’s long-term thesis is simple and demanding: people should not live
 
 ## Mission
 
-To build an independent, world-class technology ecosystem from Indonesia — one that connects social life, private communication, intelligent systems, and durable infrastructure — and to steward products with the seriousness of institutions that intend to last.
+To build an independent, world-class technology ecosystem — connecting social life, private communication, intelligent systems, and durable infrastructure — and to steward products with the seriousness of institutions that intend to last.
 
 ### What “elite” means here
 
@@ -71,58 +68,25 @@ Orbis Elite organises its work as **connected layers**, not isolated apps.
 ┌─────────────────────────────────────────────────────────────┐
 │                     ORBIS ELITE ECOSYSTEM                   │
 ├───────────────┬───────────────┬───────────────┬─────────────┤
-│   Platforms   │  Engineering  │     Media     │  Commerce   │
-│  Social & Comms│ Languages &  │ Entertainment │ Retail &    │
-│  Identity     │  Infrastructure│ Studios & News│  Services   │
+│   Platforms   │  Engineering  │     Media     │  Services   │
+│  Social & Comms│ Languages &  │ Entertainment │ Maps &      │
+│  Identity     │  Infrastructure│ & streaming  │  Payments   │
 ├───────────────┴───────────────┴───────────────┴─────────────┤
 │     Shared foundations: identity · security · media · AI    │
 │              payments · analytics · cloud runtime           │
 └─────────────────────────────────────────────────────────────┘
 ```
 
-### I. Platforms — social, communication, identity
+### Brands
 
-| Product | Role in the ecosystem |
+| Brand | Role in the ecosystem |
 | --- | --- |
 | **CoreX** | Public social layer — visual sharing, communities, creators, live experiences, and digital presence |
 | **CoreX Messenger** | Private real-time communication — messaging, multimedia, privacy controls, multi-device sync |
 | **CorePass** | Digital wallet and payments integrated across CoreX experiences |
-| **CoreCast / CoreCircle** | Public channels and community spaces inside the CoreX network |
-| **CorePass-linked identity** | Account, verification, and transaction continuity across Orbis Elite services |
-
-CoreX is designed around the principle *“Connecting the Core of the World”*: one coherent network for expression, community, creativity, and economic activity — while CoreX Messenger protects the private conversation layer.
-
-### II. Engineering — languages, systems, infrastructure
-
-| Initiative | Role |
-| --- | --- |
-| **Kelorin** | Independent general-purpose programming language for clarity, safety, performance, and self-hosting |
-| **kelorin-textmate** | Official TextMate / editor grammar for Kelorin (`.kn`) |
-| **Realtime & distributed systems** | Messaging, media distribution, APIs, and service foundations for CoreX-scale products |
-| **AI systems** | Personalisation, recommendations, safety, optimisation, and intelligent interaction across the stack |
-| **Cloud & security architecture** | Scalable runtime, privacy posture, and cross-platform reliability |
-
-Public engineering work begins with **Kelorin** — a language and toolchain built to Orbis Elite’s own contracts, acceptance discipline, and long-horizon self-hosting roadmap.
-
-### III. Media, entertainment & information
-
-| Brand / line | Focus |
-| --- | --- |
 | **Orbisflix** | Streaming and digital entertainment heritage of the group |
-| **Orbis Studios** | Media production and creative pipelines |
-| **Orbis News / related media** | Information and publishing surfaces within the wider group |
-| **Orxina · Vorcelis · VirenX** | Specialist technology and media-adjacent product lines under Orbis Elite |
-
-### IV. Commerce, finance, maps & real-world services
-
-| Domain | Examples in the Orbis Elite portfolio |
-| --- | --- |
-| **Digital finance** | Wallet and payment rails (CorePass and related finance initiatives) |
-| **Commerce & retail** | Consumer commerce brands and marketplace experiences |
-| **Fashion** | Lifestyle and retail labels within the group |
-| **Mapping** | Geozen Maps and location technology |
-| **Property & travel** | Real-estate and ticketing / travel service lines |
-| **Enterprise software** | NoveX Technologies and related systems products |
+| **Geozen Maps** | Mapping and location technology |
+| **Kelorin** | Independent general-purpose programming language for clarity, safety, performance, and self-hosting |
 
 ---
 
@@ -181,29 +145,12 @@ Language specification, compiler design, native profiles, identity assets, deskt
 
 ---
 
-## Corporate structure
-
-Orbis Elite operates as a group with regional entities under a single founder-led vision:
-
-| Entity | Role |
-| --- | --- |
-| **Orbis Elite, Inc.** | Parent technology company and brand steward |
-| **PT Orbis Elite Industries** | Indonesian operating company |
-| **Orbis Elite Pte. Ltd.** | Singapore entity |
-| **Orbis Elite Sdn. Bhd.** | Malaysia entity |
-
-Additional product companies and brands are developed under Orbis Elite stewardship as the ecosystem expands.
-
----
-
 ## Leadership
 
 ### Yudhi Isman  
 **Founder, Chairman & Chief Executive Officer**
 
 Yudhi Isman leads Orbis Elite’s corporate strategy, product direction, technology architecture, and long-term ecosystem design. His approach combines hands-on engineering with institutional product thinking: build core systems first, connect them deliberately, and hold quality as a non-negotiable.
-
-Stewardship of public engineering — including Kelorin commit identity — is recorded as **Yudhi Isman and Orbis Elite**.
 
 ---
 
@@ -216,21 +163,7 @@ Stewardship of public engineering — including Kelorin commit identity — is r
 | **Integration** | Shared foundations where they improve user experience |
 | **Measurement** | Acceptance suites, capacity limits, generation identity |
 | **Permanence** | Designs intended for decades of maintenance, not disposable demos |
-| **Global readiness** | Multilingual, multi-device, multi-market architecture |
-
----
-
-## Connect
-
-| Channel | |
-| --- | --- |
-| **Website** | [https://orbiselite.com](https://orbiselite.com) |
-| **GitHub** | [https://github.com/OrbisElite](https://github.com/OrbisElite) |
-| **General contact** | [contact@orbiselite.com](mailto:contact@orbiselite.com) |
-| **Engineering contact** | [orbiselite@gmail.com](mailto:orbiselite@gmail.com) |
-| **Support** | [support@orbiselite.com](mailto:support@orbiselite.com) |
-| **X** | [@orbiselite](https://x.com/orbiselite) |
-| **LinkedIn** | [company/orbiselite](https://www.linkedin.com/company/orbiselite) |
+| **Worldwide** | Multilingual, multi-device, multi-market architecture |
 
 ---
 
@@ -240,8 +173,7 @@ Stewardship of public engineering — including Kelorin commit identity — is r
 
 <p align="center">
   <sub>
-    © Orbis Elite, Inc. · PT Orbis Elite Industries<br>
-    Steward: <strong>Yudhi Isman and Orbis Elite</strong><br>
-    Independent technology. Integrated ecosystem. Enduring craft.
+    © 2022–present Orbis Elite, Inc.<br>
+    Independent technology. Integrated ecosystem. Worldwide.
   </sub>
 </p>
